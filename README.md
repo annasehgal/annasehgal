@@ -92,11 +92,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#69](undefined)
-2. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#69](undefined)
-3. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#65](undefined)
-4. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#65](undefined)
-5. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#64](undefined)
+1. Opened issue [annasehgal/qaoa-implementation#1](https://github.com/annasehgal/qaoa-implementation/issues/1)
+2. Closed [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
+3. Closed [annasehgal/the-mappers#13](https://github.com/annasehgal/the-mappers/issues/13)
+4. Opened issue [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
+5. Opened issue [annasehgal/the-mappers#14](https://github.com/annasehgal/the-mappers/issues/14)
 <!-- ACTIVITY:END -->
 ---
 
