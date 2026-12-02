@@ -92,11 +92,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Opened issue [annasehgal/qaoa-implementation#1](https://github.com/annasehgal/qaoa-implementation/issues/1)
-2. Closed [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
-3. Closed [annasehgal/the-mappers#13](https://github.com/annasehgal/the-mappers/issues/13)
-4. Opened issue [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
-5. Opened issue [annasehgal/the-mappers#14](https://github.com/annasehgal/the-mappers/issues/14)
+1. Closed [annasehgal/the-mappers#14](https://github.com/annasehgal/the-mappers/issues/14)
+2. Opened issue [annasehgal/qaoa-implementation#1](https://github.com/annasehgal/qaoa-implementation/issues/1)
+3. Closed [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
+4. Closed [annasehgal/the-mappers#13](https://github.com/annasehgal/the-mappers/issues/13)
+5. Opened issue [annasehgal/the-mappers#15](https://github.com/annasehgal/the-mappers/issues/15)
 <!-- ACTIVITY:END -->
 ---
 
