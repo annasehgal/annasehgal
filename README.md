@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <!-- HEADER -->
 <h1 align="center">
-  Hi, I'm [Anna Sehgal](https://annasehgal.com/) 
+  Hi, I'm Anna Sehgal
 </h1>
 <p align="center">
  <i>Computer Science Student | Machine Learning | Software Engineering | AI</i>
@@ -143,6 +143,9 @@ Tools & Platforms
   </a>
   <a href="https://github.com/annasehgal" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://annasehgal.com/" target="_blank">
+    <img src="https://img.shields.io/badge/whoami-anna-blue?style=for-the-badge" alt="Portfolio"/>
   </a>
 </p>
 
