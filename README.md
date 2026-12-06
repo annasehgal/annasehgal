@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <!-- HEADER -->
 <h1 align="center">
-  Hi, I'm Anna Sehgal
+  Hi, I'm [Anna Sehgal](https://annasehgal.com/))
 </h1>
 <p align="center">
  <i>Computer Science Student | Machine Learning | Software Engineering | AI</i>
