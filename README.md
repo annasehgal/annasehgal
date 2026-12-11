@@ -92,11 +92,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Opened issue [annasehgal/whoami#1](https://github.com/annasehgal/whoami/issues/1)
-2. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
-3. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
-4. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#71](undefined)
-5. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#71](undefined)
+1. Opened issue [annasehgal/adoptare#8](https://github.com/annasehgal/adoptare/issues/8)
+2. Closed [annasehgal/adoptare#4](https://github.com/annasehgal/adoptare/issues/4)
+3. Opened issue [annasehgal/whoami#1](https://github.com/annasehgal/whoami/issues/1)
+4. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
+5. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
 <!-- ACTIVITY:END -->
 ---
 
