@@ -92,11 +92,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Opened issue [annasehgal/adoptare#8](https://github.com/annasehgal/adoptare/issues/8)
-2. Closed [annasehgal/adoptare#4](https://github.com/annasehgal/adoptare/issues/4)
-3. Opened issue [annasehgal/whoami#1](https://github.com/annasehgal/whoami/issues/1)
-4. Merged PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
-5. Opened PR [Break-Through-Tech/Global-Financial-Firm-1C-kickstarter-crowdfunding-recommendation-engine#72](undefined)
+1. Closed [annasehgal/adoptare#3](https://github.com/annasehgal/adoptare/issues/3)
+2. Closed [annasehgal/adoptare#7](https://github.com/annasehgal/adoptare/issues/7)
+3. Closed [annasehgal/adoptare#8](https://github.com/annasehgal/adoptare/issues/8)
+4. Opened issue [annasehgal/adoptare#8](https://github.com/annasehgal/adoptare/issues/8)
+5. Closed [annasehgal/adoptare#4](https://github.com/annasehgal/adoptare/issues/4)
 <!-- ACTIVITY:END -->
 ---
 
