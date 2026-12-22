@@ -41,7 +41,8 @@ Here are some ideas to get you started:
 - I'm currently exploring machine learning, software engineering, and quantum computing through hands-on projects.
 - I enjoy challenging myself with new technologies and believe the best way to learn is by building.
 - My goal is to become a well-rounded engineer who creates practical and meaningful solutions.
-- Recently I have been exploring machine learning, asphalt pavement simulation, and working on non-profit called (adoptare)[https://adoptare.store/] as technical intern.
+- Recently I have been exploring machine learning, asphalt pavement simulation, and reinforcement learning.
+- Worked for non-profit called (adoptare)[https://adoptare.store/] as technical intern.
 - I'm interested in efficient AI systems, particularly hardware-aware and algorithmic optimization. I'm exploring the limitations of running AI models across different computing environments and how hybrid local-cloud approaches can improve performance, resource utilization, and accessibility.
 
 ---
