@@ -93,11 +93,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Opened issue [annasehgal/quantized-llm-comparison#3](https://github.com/annasehgal/quantized-llm-comparison/issues/3)
-2. Opened issue [annasehgal/quantized-llm-comparison#2](https://github.com/annasehgal/quantized-llm-comparison/issues/2)
-3. Opened issue [annasehgal/quantized-llm-comparison#1](https://github.com/annasehgal/quantized-llm-comparison/issues/1)
-4. Closed [annasehgal/adoptare#3](https://github.com/annasehgal/adoptare/issues/3)
-5. Closed [annasehgal/adoptare#7](https://github.com/annasehgal/adoptare/issues/7)
+1. Opened issue [emilylaiken/merradownload#9](https://github.com/emilylaiken/merradownload/issues/9)
+2. Opened issue [annasehgal/quantized-llm-comparison#3](https://github.com/annasehgal/quantized-llm-comparison/issues/3)
+3. Opened issue [annasehgal/quantized-llm-comparison#2](https://github.com/annasehgal/quantized-llm-comparison/issues/2)
+4. Opened issue [annasehgal/quantized-llm-comparison#1](https://github.com/annasehgal/quantized-llm-comparison/issues/1)
+5. Closed [annasehgal/adoptare#3](https://github.com/annasehgal/adoptare/issues/3)
 <!-- ACTIVITY:END -->
 ---
 
