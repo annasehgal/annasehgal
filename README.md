@@ -93,11 +93,11 @@ Tools & Platforms
 ## Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-1. Merged PR [annasehgal/awesome-university#12](undefined)
-2. Opened PR [annasehgal/awesome-university#12](undefined)
-3. Merged PR [annasehgal/awesome-university#11](undefined)
-4. Opened PR [annasehgal/awesome-university#11](undefined)
-5. Merged PR [annasehgal/awesome-university#10](undefined)
+1. Merged PR [annasehgal/awesome-university#17](undefined)
+2. Opened PR [annasehgal/awesome-university#17](undefined)
+3. Merged PR [annasehgal/awesome-university#16](undefined)
+4. Opened PR [annasehgal/awesome-university#16](undefined)
+5. Merged PR [annasehgal/awesome-university#15](undefined)
 <!-- ACTIVITY:END -->
 ---
 
